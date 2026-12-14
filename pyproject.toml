@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voltensor"
+version = "0.1.0"
+description = "Client for the VOLτENSOR API — HK volatility surfaces and audited OTC pricing."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "AINFER Limited" }]
+keywords = ["volatility", "options", "hong-kong", "finance", "structured-products", "mcp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = ["requests>=2.28"]
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+
+[project.urls]
+Homepage = "https://voltensor.com"
+Documentation = "https://voltensor.com/api-docs/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
