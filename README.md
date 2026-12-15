@@ -1,5 +1,7 @@
 # VOLτENSOR Python SDK
 
+[![Voltensor — HK Volatility Surfaces & Audited OTC Pricing MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.voltensor/voltensor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.voltensor/voltensor-mcp)
+
 A thin, typed client for the VOLτENSOR API — HK equity volatility surfaces
 and audited OTC pricing. It wraps the same kernel the MCP server and the REST
 API serve, so a script, a notebook and an AI agent all reach identical
