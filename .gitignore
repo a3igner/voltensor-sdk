@@ -4,3 +4,7 @@ dist/
 __pycache__/
 *.pyc
 .venv/
+
+# The GitHub wiki is published as its OWN repository (voltensor-sdk.wiki.git),
+# cloned here only to push pages. It is not part of the SDK source tree.
+wiki/

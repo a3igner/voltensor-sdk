@@ -10,10 +10,11 @@ numbers.
 ## Install
 
 ```bash
-pip install "voltensor @ git+https://github.com/a3igner/voltensor-sdk.git"
+pip install voltensor
 ```
 
-Requires Python ≥ 3.9 and `requests`.
+Requires Python ≥ 3.9 and `requests`. The package is on PyPI; to work from
+source instead, `pip install "voltensor @ git+https://github.com/a3igner/voltensor-sdk.git"`.
 
 ## Quick start
 
